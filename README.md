@@ -68,12 +68,12 @@
 
 <div dir="rtl">
 
-- **NPV / NPVT / NPVS** — واردکردن آفلاین فایل‌های `.npv`، `.npvt` و `.npvs` با Drag & Drop؛ فایل‌های نامعتبر با نام و دلیل گزارش می‌شوند.
-- **V2Ray / Xray** — پشتیبانی از VLESS (شامل REALITY)، VMess، Trojan، Shadowsocks، Hysteria2، WireGuard، SSH، SOCKS، HTTP، DNSTT و Xray JSON.
+- **پشتیبانی NPV / NPVT / NPVS** — واردکردن آفلاین فایل‌های `.npv`، `.npvt` و `.npvs` با Drag & Drop؛ فایل‌های نامعتبر با نام و دلیل گزارش می‌شوند.
+- **پشتیبانی V2Ray / Xray** — از VLESS (شامل REALITY)، VMess، Trojan، Shadowsocks، Hysteria2، WireGuard، SSH، SOCKS، HTTP، DNSTT و Xray JSON.
 - **مدیریت کانفیگ** — واردکردن، مرتب‌سازی، تست پینگ و اتصال از یک برنامه؛ حذف کانفیگ‌های غیرفعال با تأیید.
 - **اتصال هوشمند** — انتخاب سریع‌ترین کانفیگ با تست پینگ واقعی و تأیید عبور ترافیک؛ جابه‌جایی خودکار اگر سرور از کار بیفتد.
 - **پایش زنده** — ترافیک، پینگ، لاگ‌ها، آیکون سیستم‌ترای و تم روشن/تاریک.
-- **DNS** — Cloudflare، Google، Quad9، AdGuard، OpenDNS، NextDNS و DNS سفارشی؛ پشتیبانی از DoT/DoH/DoQ و محافظت در برابر ربایش DNS.
+- **تنظیمات DNS** — Cloudflare، Google، Quad9، AdGuard، OpenDNS، NextDNS و DNS سفارشی؛ پشتیبانی از DoT/DoH/DoQ و محافظت در برابر ربایش DNS.
 - **حالت TUN** — از طریق Wintun؛ برای این حالت برنامه باید با Administrator اجرا شود.
 - **رابط فارسی و انگلیسی** — چیدمان RTL برای فارسی و LTR برای انگلیسی.
 - **موتور sing-box** — موتور پروکسی متن‌باز sing-box.
@@ -96,47 +96,47 @@
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/01-desktop-home-disconnected.png"><img src="docs/screenshots/01-desktop-home-disconnected.png" width="480" alt="Rez Guard Home — disconnected"></a>
-<br><sub><strong>Home</strong> — قطع‌شده / Disconnected</sub>
+<br><sub><strong>Home</strong> — Disconnected<br>خانه — قطع‌شده</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/02-desktop-home-connected.png"><img src="docs/screenshots/02-desktop-home-connected.png" width="480" alt="Rez Guard Home — connected"></a>
-<br><sub><strong>Home</strong> — متصل / Connected</sub>
+<br><sub><strong>Home</strong> — Connected<br>خانه — متصل</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/03-state-connecting-demo.png"><img src="docs/screenshots/03-state-connecting-demo.png" width="480" alt="Rez Guard connecting state"></a>
-<br><sub><strong>Connecting</strong> — در حال اتصال (نمایشی)</sub>
+<br><sub><strong>Connecting</strong> — demo state<br>در حال اتصال — نمایشی</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/04-state-error-demo.png"><img src="docs/screenshots/04-state-error-demo.png" width="480" alt="Rez Guard error state"></a>
-<br><sub><strong>Error</strong> — خطا (نمایشی)</sub>
+<br><sub><strong>Error</strong> — demo state<br>خطا — نمایشی</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/05-desktop-npv.png"><img src="docs/screenshots/05-desktop-npv.png" width="480" alt="Rez Guard NPV configuration files"></a>
-<br><sub><strong>NPV / NPVT / NPVS</strong> — مدیریت کانفیگ‌ها</sub>
+<br><sub><strong>NPV / NPVT / NPVS</strong> — config files<br>مدیریت کانفیگ‌ها</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/06-desktop-v2ray.png"><img src="docs/screenshots/06-desktop-v2ray.png" width="480" alt="Rez Guard V2Ray configuration files"></a>
-<br><sub><strong>V2Ray / Xray</strong> — کانفیگ‌های V2Ray</sub>
+<br><sub><strong>V2Ray / Xray</strong> — config files<br>کانفیگ‌های V2Ray</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/07-desktop-dns.png"><img src="docs/screenshots/07-desktop-dns.png" width="480" alt="Rez Guard DNS settings"></a>
-<br><sub><strong>DNS</strong> — تنظیمات DNS</sub>
+<br><sub><strong>DNS</strong> — settings<br>تنظیمات DNS</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/08-desktop-invite.png"><img src="docs/screenshots/08-desktop-invite.png" width="480" alt="Rez Guard invite friends"></a>
-<br><sub><strong>Invite</strong> — دعوت دوستان</sub>
+<br><sub><strong>Invite</strong> — friends<br>دعوت دوستان</sub>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center" valign="top">
 <a href="docs/screenshots/09-desktop-settings.png"><img src="docs/screenshots/09-desktop-settings.png" width="620" alt="Rez Guard settings"></a>
-<br><sub><strong>Settings</strong> — تنظیمات برنامه</sub>
+<br><sub><strong>Settings</strong> — app preferences<br>تنظیمات برنامه</sub>
 </td>
 </tr>
 </table>
@@ -147,11 +147,11 @@
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/16-desktop-home-fa-rtl.png"><img src="docs/screenshots/16-desktop-home-fa-rtl.png" width="480" alt="Rez Guard home in Persian RTL"></a>
-<br><sub><strong>خانه</strong> — فارسی RTL</sub>
+<br><sub><strong>Home</strong> — Persian RTL<br>خانه — فارسی</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/17-desktop-dns-fa-rtl.png"><img src="docs/screenshots/17-desktop-dns-fa-rtl.png" width="480" alt="Rez Guard DNS in Persian RTL"></a>
-<br><sub><strong>DNS</strong> — فارسی RTL</sub>
+<br><sub><strong>DNS</strong> — Persian RTL<br>DNS — فارسی</sub>
 </td>
 </tr>
 </table>

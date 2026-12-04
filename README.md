@@ -1,164 +1,290 @@
-# Rez Guard – VPN & V2Ray Configuration Manager
+<div align="center">
 
-**Rez Guard** is a Windows desktop application for managing and using supported VPN configuration files — including the **NPV**, **NPVT** and **NPVS** formats — with integrated **V2Ray** support.
+<img src="assets/rez-guard-cyber-shield-emblem.png" width="190" alt="Rez Guard — cyber shield emblem">
 
-![Rez Guard – Cyber Shield Emblem](assets/rez-guard-cyber-shield-emblem.png)
+<h1>Rez Guard</h1>
 
-## ✨ Confirmed Features
+<h3>NPV / NPVT / NPVS for Windows</h3>
 
-- **NPV / NPVT / NPVS support** — offline import of supported VPN profile files (`.npv`, `.npvt`, `.npvs`).
-- **V2Ray / Xray JSON support** — multi-protocol outbounds (VLESS incl. REALITY, VMess, Trojan, Shadowsocks, Hysteria2, WireGuard, SSH, SOCKS, HTTP, DNSTT, Xray JSON).
-- **Windows** — TUN mode via Wintun (requires running as administrator).
+<p dir="rtl"><strong>نصب، اجرا و مدیریت فایل‌های NPV، NPVT و NPVS در ویندوز با Rez Guard</strong></p>
 
-## 📸 Real Screenshots
+<p><strong>Download NPV for Windows</strong> — a desktop client for NPV, NPVT and NPVS profiles with integrated V2Ray / Xray support.</p>
 
-### Windows – English
+<p>
+<img src="https://img.shields.io/badge/version-2.17.0-1f6feb?style=flat-square" alt="Version 2.17.0">
+<img src="https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows x64">
+<img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT License">
+<img src="https://img.shields.io/badge/signature-Ed25519-8250df?style=flat-square" alt="Ed25519 signature">
+</p>
 
-![Desktop home – disconnected](docs/screenshots/01-desktop-home-disconnected.png)
+<p>
+<a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a>
+&nbsp;
+<a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a>
+</p>
 
-![Desktop home – connected](docs/screenshots/02-desktop-home-connected.png)
+<p><sub>Windows x64 · v2.17.0 · <a href="https://github.com/rezguardapp/rez-guard-releases/releases/latest">همه انتشارها / All releases</a></sub></p>
 
-![State – connecting (demo)](docs/screenshots/03-state-connecting-demo.png)
-
-![State – error (demo)](docs/screenshots/04-state-error-demo.png)
-
-![Desktop NPV](docs/screenshots/05-desktop-npv.png)
-
-![Desktop V2Ray](docs/screenshots/06-desktop-v2ray.png)
-
-![Desktop DNS](docs/screenshots/07-desktop-dns.png)
-
-![Desktop Invite](docs/screenshots/08-desktop-invite.png)
-
-![Desktop Settings](docs/screenshots/09-desktop-settings.png)
-
-![Desktop About](docs/screenshots/10-desktop-about.png)
-
-### Mobile – English
-
-![Mobile home – connected](docs/screenshots/11-mobile-home-connected.png)
-
-![Mobile configs](docs/screenshots/12-mobile-configs.png)
-
-![Mobile DNS](docs/screenshots/13-mobile-dns.png)
-
-![Mobile settings](docs/screenshots/14-mobile-settings.png)
-
-### Windows – Persian (RTL)
-
-![Mobile home – Persian RTL](docs/screenshots/15-mobile-home-fa-rtl.png)
-
-![Desktop home – Persian RTL](docs/screenshots/16-desktop-home-fa-rtl.png)
-
-![Desktop DNS – Persian RTL](docs/screenshots/17-desktop-dns-fa-rtl.png)
-
-## 📦 Installation
-
-### Windows
-
-- `REZ-GUARD-2.17.0-x64-setup.exe` — NSIS installer
-- `REZ-GUARD-2.17.0-x64-portable.exe` — portable executable
-
-**Direct download (no GitHub account required):**
-
-- [Download REZ Guard v2.17.0 – Installer](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-setup.exe)
-- [Download REZ Guard v2.17.0 – Portable](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-portable.exe)
-
-## 🔐 Security
-
-- Official builds are authenticated with an **Ed25519 authorship signature**.
-- The **private key** is kept outside the repository and is never committed.
-- The **public key** is shipped inside the application.
-- Signing / verification is performed with the release signing workflow.
-
-## 📄 Version
-
-- **v2.17.0** — this release.
-
-## 📄 License
-
-Released under the MIT License.
-
-## ✍️ Creator
-
-Created by **Reza Donyavi** — [YouTube](https://www.youtube.com/@RezaDonyavi_TV) · [Telegram](https://t.me/RezaDonyavi_TV) · [Donate](https://donofa.com/rezadonyavi)
+</div>
 
 ---
 
-# رضا دنیوی – Rez Guard
+## ⬇️ دانلود / Download
 
-**Rez Guard** یک نرم‌افزار ویندوزی برای مدیریت و استفاده از فایل‌های کانفیگ VPN — از جمله فرمت‌های **NPV، NPVT و NPVS** — با پشتیبانی یکپارچه از **V2Ray** است.
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
 
-![رضا دنیوی – آرم شمشیر سایه‌سیاه Rez Guard](assets/rez-guard-cyber-shield-emblem.png)
+<h3>🧩 نسخه نصبی</h3>
+<p><strong>Installer</strong></p>
 
-## ✨ امکانات تأییدشده
+<p>برای نصب معمولی روی ویندوز. برنامه نصب می‌شود و از منوی Start اجرا می‌شود.</p>
 
-- پشتیبانی NPV / NPVT / NPVS — واردسازی آفلاین فایل‌های کانفیگ.
-- پشتیبانی V2Ray / Xray JSON — multi-protocol outbounds.
-- حالت Windows — TUN از طریق Wintun (نیازمند اجرای با Administrator).
+<p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a></p>
 
-## 📸 اسکرین‌شات‌های واقعی
+<p><sub><code>REZ-GUARD-2.17.0-x64-setup.exe</code><br>حدود ۱۱۳ مگابایت</sub></p>
 
-### ویندوز – فارسی (RTL)
+</td>
+<td width="50%" valign="top" align="center">
 
-![خانه‌ی دسکتاپ – قطع شده](docs/screenshots/01-desktop-home-disconnected.png)
+<h3>🎒 نسخه پرتابل</h3>
+<p><strong>Portable</strong></p>
 
-![خانه‌ی دسکتاپ – متصل](docs/screenshots/02-desktop-home-connected.png)
+<p>بدون نصب. فایل اجرایی را اجرا کنید؛ مناسب برای اجرا از فلش یا تست سریع.</p>
 
-![وضعیت – در حال اتصال (نمایشی)](docs/screenshots/03-state-connecting-demo.png)
+<p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a></p>
 
-![وضعیت – خطا (نمایشی)](docs/screenshots/04-state-error-demo.png)
+<p><sub><code>REZ-GUARD-2.17.0-x64-portable.exe</code><br>حدود ۱۱۳ مگابایت</sub></p>
 
-![NPV در دسکتاپ](docs/screenshots/05-desktop-npv.png)
+</td>
+</tr>
+</table>
 
-![V2Ray در دسکتاپ](docs/screenshots/06-desktop-v2ray.png)
+<p align="center"><sub>هر دو نسخه برای <strong>Windows x64</strong> هستند · <a href="https://github.com/rezguardapp/rez-guard-releases/releases/latest">صفحه آخرین انتشار</a></sub></p>
 
-![DNS در دسکتاپ](docs/screenshots/07-desktop-dns.png)
+> **دانلود بدون حساب GitHub:** لینک‌های بالا مستقیم به فایل‌های Release هستند و برای دانلود به حساب GitHub نیاز ندارید.
 
-![Invite در دسکتاپ](docs/screenshots/08-desktop-invite.png)
+## ✨ امکانات اصلی
 
-![Settings در دسکتاپ](docs/screenshots/09-desktop-settings.png)
+<div dir="rtl">
 
-![About در دسکتاپ](docs/screenshots/10-desktop-about.png)
+- **NPV / NPVT / NPVS** — واردکردن آفلاین فایل‌های `.npv`، `.npvt` و `.npvs` با Drag & Drop؛ فایل‌های نامعتبر با نام و دلیل گزارش می‌شوند.
+- **V2Ray / Xray** — پشتیبانی از VLESS (شامل REALITY)، VMess، Trojan، Shadowsocks، Hysteria2، WireGuard، SSH، SOCKS، HTTP، DNSTT و Xray JSON.
+- **مدیریت کانفیگ** — واردکردن، مرتب‌سازی، تست پینگ و اتصال از یک برنامه؛ حذف کانفیگ‌های غیرفعال با تأیید.
+- **اتصال هوشمند** — انتخاب سریع‌ترین کانفیگ با تست پینگ واقعی و تأیید عبور ترافیک؛ جابه‌جایی خودکار اگر سرور از کار بیفتد.
+- **پایش زنده** — ترافیک، پینگ، لاگ‌ها، آیکون سیستم‌ترای و تم روشن/تاریک.
+- **DNS** — Cloudflare، Google، Quad9، AdGuard، OpenDNS، NextDNS و DNS سفارشی؛ پشتیبانی از DoT/DoH/DoQ و محافظت در برابر ربایش DNS.
+- **حالت TUN** — از طریق Wintun؛ برای این حالت برنامه باید با Administrator اجرا شود.
+- **رابط فارسی و انگلیسی** — چیدمان RTL برای فارسی و LTR برای انگلیسی.
+- **موتور sing-box** — موتور پروکسی متن‌باز sing-box.
 
-### موبایل – فارسی (RTL)
+</div>
 
-![خانه‌ی موبایل – متصل](docs/screenshots/15-mobile-home-fa-rtl.png)
+> **نکته:** Rez Guard یک کلاینت است؛ برای اتصال به کانفیگ سمت سرور خودتان نیاز دارید.
 
-![پیکربندی‌های موبایل](docs/screenshots/12-mobile-configs.png)
+## 🖥️ تصاویر واقعی برنامه (ویندوز)
 
-![DNS موبایل](docs/screenshots/13-mobile-dns.png)
+<div dir="rtl">
 
-![Settings موبایل](docs/screenshots/14-mobile-settings.png)
+<p>تصاویر زیر از رابط واقعی نسخه ویندوز هستند. برای دیدن اندازه کامل، روی هر تصویر کلیک کنید.</p>
 
-### ویندوز – فارسی (RTL)
+</div>
 
-![خانه‌ی دسکتاپ – فارسی RTL](docs/screenshots/16-desktop-home-fa-rtl.png)
+### ویندوز — رابط انگلیسی
 
-![DNS در دسکتاپ – فارسی RTL](docs/screenshots/17-desktop-dns-fa-rtl.png)
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="docs/screenshots/01-desktop-home-disconnected.png"><img src="docs/screenshots/01-desktop-home-disconnected.png" width="480" alt="Rez Guard Home — disconnected"></a>
+<br><sub><strong>Home</strong> — قطع‌شده / Disconnected</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="docs/screenshots/02-desktop-home-connected.png"><img src="docs/screenshots/02-desktop-home-connected.png" width="480" alt="Rez Guard Home — connected"></a>
+<br><sub><strong>Home</strong> — متصل / Connected</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="docs/screenshots/03-state-connecting-demo.png"><img src="docs/screenshots/03-state-connecting-demo.png" width="480" alt="Rez Guard connecting state"></a>
+<br><sub><strong>Connecting</strong> — در حال اتصال (نمایشی)</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="docs/screenshots/04-state-error-demo.png"><img src="docs/screenshots/04-state-error-demo.png" width="480" alt="Rez Guard error state"></a>
+<br><sub><strong>Error</strong> — خطا (نمایشی)</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="docs/screenshots/05-desktop-npv.png"><img src="docs/screenshots/05-desktop-npv.png" width="480" alt="Rez Guard NPV configuration files"></a>
+<br><sub><strong>NPV / NPVT / NPVS</strong> — مدیریت کانفیگ‌ها</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="docs/screenshots/06-desktop-v2ray.png"><img src="docs/screenshots/06-desktop-v2ray.png" width="480" alt="Rez Guard V2Ray configuration files"></a>
+<br><sub><strong>V2Ray / Xray</strong> — کانفیگ‌های V2Ray</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="docs/screenshots/07-desktop-dns.png"><img src="docs/screenshots/07-desktop-dns.png" width="480" alt="Rez Guard DNS settings"></a>
+<br><sub><strong>DNS</strong> — تنظیمات DNS</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="docs/screenshots/08-desktop-invite.png"><img src="docs/screenshots/08-desktop-invite.png" width="480" alt="Rez Guard invite friends"></a>
+<br><sub><strong>Invite</strong> — دعوت دوستان</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<a href="docs/screenshots/09-desktop-settings.png"><img src="docs/screenshots/09-desktop-settings.png" width="620" alt="Rez Guard settings"></a>
+<br><sub><strong>Settings</strong> — تنظیمات برنامه</sub>
+</td>
+</tr>
+</table>
 
-## 📦 نصب
+### ویندوز — رابط فارسی (RTL)
 
-### ویندوز
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="docs/screenshots/16-desktop-home-fa-rtl.png"><img src="docs/screenshots/16-desktop-home-fa-rtl.png" width="480" alt="Rez Guard home in Persian RTL"></a>
+<br><sub><strong>خانه</strong> — فارسی RTL</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="docs/screenshots/17-desktop-dns-fa-rtl.png"><img src="docs/screenshots/17-desktop-dns-fa-rtl.png" width="480" alt="Rez Guard DNS in Persian RTL"></a>
+<br><sub><strong>DNS</strong> — فارسی RTL</sub>
+</td>
+</tr>
+</table>
 
-- `REZ-GUARD-2.17.0-x64-setup.exe` — Installer (NSIS)
-- `REZ-GUARD-2.17.0-x64-portable.exe` — Portable
+<sub>این تصاویر از رابط واقعی برنامه هستند؛ ممکن است جزئیات جزئی در نسخه‌های مختلف رابط تغییر کرده باشد.</sub>
 
-**دانلود مستقیم (بدون نیاز به حساب GitHub):**
+## 🚀 شروع سریع
 
-- [دانلود REZ Guard v2.17.0 – Installer](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-setup.exe)
-- [دانلود REZ Guard v2.17.0 – Portable](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-portable.exe)
+<div dir="rtl">
 
-## 🔐 امنیت
+1. **دانلود** — نسخه نصبی یا پرتابل را از بخش دانلود بگیرید.
+2. **اجرا** — فایل نصبی را نصب و اجرا کنید، یا فایل پرتابل را مستقیم اجرا کنید.
+3. **واردکردن کانفیگ** — در صفحه NPV/S/T دکمه Import را بزنید یا فایل `.npv`، `.npvt` یا `.npvs` را روی صفحه Drag & Drop کنید. کانفیگ‌های V2Ray / Xray JSON هم در تب V2Ray قابل واردکردن هستند.
+4. **اتصال** — یک کانفیگ را انتخاب کنید و دکمه Power را بزنید. برای حالت TUN برنامه را با Administrator اجرا کنید.
 
-- تبلیغات ساخت‌یافته با **امضای Ed25519** تایید می‌شود.
-- کلید **خصوصی** خارج از مخزن نگه داشته می‌شود.
-- کلید **عمومی** در داخل اپ توزیع می‌شود.
+</div>
 
-## 📄 نسخه
+## 🔐 امنیت و اعتبارسنجی فایل
 
-- **v2.17.0** — این release.
+<div dir="rtl">
 
-## ✍️ خالق
+- فایل‌های انتشار رسمی با **امضای دیجیتال Ed25519** قابل اعتبارسنجی هستند.
+- برای هر دو فایل اجرایی، فایل امضا (`.sig`) و فهرست هش `SHA256SUMS.txt` در Release منتشر می‌شود.
+- امضای دیجیتال **اصالت و یکپارچگی** فایل را نشان می‌دهد؛ به‌تنهایی تضمین‌کننده بی‌خطر بودن نرم‌افزار نیست.
+- امضای Ed25519 همان **Windows Authenticode** نیست؛ ویندوز ممکن است هنگام اجرا هشدار SmartScreen نمایش دهد. برای کاهش این هشدار به گواهی Code Signing نیاز است.
 
-ساخته شده توسط **رضا دنیوی** — [YouTube](https://www.youtube.com/@RezaDonyavi_TV) · [تلگرام](https://t.me/RezaDonyavi_TV) · [Donate](https://donofa.com/rezadonyavi)
+</div>
+
+**بررسی SHA-256 در PowerShell:**
+
+```powershell
+Get-FileHash .\REZ-GUARD-2.17.0-x64-setup.exe -Algorithm SHA256
+```
+
+هش محاسبه‌شده را با `SHA256SUMS.txt` مقایسه کنید.
+
+<details>
+<summary>اثر انگشت کلید عمومی / Public key fingerprint</summary>
+
+```text
+28e2702d848f1627e94c3bc9d4507697ed51d3b101fdb23e282507a57626d618
+```
+
+</details>
+
+## 👤 سازنده Rez Guard
+
+<table>
+<tr>
+<td width="180" align="center" valign="top">
+<img src="assets/reza-donyavi.png" width="160" alt="Reza Donyavi — creator of Rez Guard">
+</td>
+<td valign="top">
+
+<h3>Reza Donyavi</h3>
+<p><strong>Creator &amp; Developer of Rez Guard</strong></p>
+
+<p dir="rtl">Rez Guard توسط رضا دنیوی با هدف ساده‌تر کردن نصب و استفاده از فایل‌های NPV، NPVT و NPVS در ویندوز توسعه داده شده است.</p>
+
+<p>
+<a href="https://www.youtube.com/@RezaDonyavi_TV">YouTube</a> ·
+<a href="https://t.me/RezaDonyavi">Telegram</a> ·
+<a href="https://donofa.com/rezadonyavi">Support</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+## 📄 مجوز / License
+
+Released under the MIT License.
+
+---
+
+<div align="center">
+
+## Rez Guard for Windows
+
+<strong>NPV / NPVT / NPVS client for Windows — with V2Ray / Xray support.</strong>
+
+</div>
+
+### Download NPV for Windows
+
+Rez Guard is a Windows desktop client for **NPV for Windows** workflows: import, organize and connect **NPV**, **NPVT** and **NPVS** configuration files, plus **V2Ray / Xray** JSON profiles. It is built for users who need an **NPV client for Windows** that also handles **NPVT** and **NPVS** profiles.
+
+| Build | File | Best for |
+|---|---|---|
+| **Installer** | [`REZ-GUARD-2.17.0-x64-setup.exe`](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-setup.exe) | Standard installation on Windows. |
+| **Portable** | [`REZ-GUARD-2.17.0-x64-portable.exe`](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-portable.exe) | Running without installation. |
+
+Both builds are for **Windows x64**. [Download the latest release →](https://github.com/rezguardapp/rez-guard-releases/releases/latest)
+
+### Features
+
+- **NPV / NPVT / NPVS** — offline import of `.npv`, `.npvt` and `.npvs` files with drag & drop and validation feedback.
+- **V2Ray / Xray for Windows** — VLESS (including REALITY), VMess, Trojan, Shadowsocks, Hysteria2, WireGuard, SSH, SOCKS, HTTP, DNSTT and Xray JSON.
+- **Config management** — import, organize, ping-test and connect from one app; delete inactive configs with confirmation.
+- **Smart Connect** — picks the fastest working config using real latency checks and traffic verification; auto-switches if the server drops.
+- **Live monitoring** — traffic, ping, logs, system tray and light/dark themes.
+- **DNS** — Cloudflare, Google, Quad9, AdGuard, OpenDNS, NextDNS and custom DNS; DoT/DoH/DoQ and DNS hijack protection.
+- **TUN mode** — via Wintun (requires running as Administrator).
+- **English and Persian UI** — LTR and RTL layouts.
+- **sing-box engine** — open-source proxy engine.
+
+> **Note:** Rez Guard is a client-only application. You need your own server-side VPN configuration.
+
+### Install NPV on Windows
+
+1. Download the **Installer** or **Portable** build.
+2. Run it. The installer sets up the app; the portable build runs without installation.
+3. Import your `.npv`, `.npvt` or `.npvs` file with the Import button or drag & drop. V2Ray / Xray JSON profiles can be imported on the V2Ray tab.
+4. Select a config and press the power button to connect. For TUN mode, run the app as Administrator.
+
+### Security and file verification
+
+- Official builds are authenticated with an **Ed25519 authorship signature**.
+- Each executable has a `.sig` file; `SHA256SUMS.txt` lists the SHA-256 hashes.
+- Public key fingerprint: `28e2702d848f1627e94c3bc9d4507697ed51d3b101fdb23e282507a57626d618`.
+- A digital signature proves authenticity and integrity. It does not, by itself, guarantee that the software is safe.
+- Ed25519 is not Windows Authenticode. SmartScreen may still show a warning; reducing that warning requires a Code Signing certificate.
+
+```powershell
+Get-FileHash .\REZ-GUARD-2.17.0-x64-setup.exe -Algorithm SHA256
+```
+
+### Created by Reza Donyavi
+
+Rez Guard is developed by **Reza Donyavi** to make installing and using NPV, NPVT and NPVS files on Windows simpler.
+
+[YouTube](https://www.youtube.com/@RezaDonyavi_TV) · [Telegram](https://t.me/RezaDonyavi) · [Support](https://donofa.com/rezadonyavi)
+
+### License
+
+Released under the MIT License.

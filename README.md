@@ -12,10 +12,45 @@
 
 ## 📸 Real Screenshots
 
-- Desktop home (disconnected / connected): `01-desktop-home-disconnected.png`, `02-desktop-home-connected.png`
-- Desktop NPV / V2Ray / DNS / Invite / Settings / About: `05-desktop-npv.png`, `06-desktop-v2ray.png`, `07-desktop-dns.png`, `08-desktop-invite.png`, `09-desktop-settings.png`, `10-desktop-about.png`
-- Mobile (connected): `11-mobile-home-connected.png`, `12-mobile-configs.png`, `13-mobile-dns.png`, `14-mobile-settings.png`
-- Persian RTL: `15-mobile-home-fa-rtl.png`, `16-desktop-home-fa-rtl.png`, `17-desktop-dns-fa-rtl.png`
+### Windows – English
+
+![Desktop home – disconnected](docs/screenshots/01-desktop-home-disconnected.png)
+
+![Desktop home – connected](docs/screenshots/02-desktop-home-connected.png)
+
+![State – connecting (demo)](docs/screenshots/03-state-connecting-demo.png)
+
+![State – error (demo)](docs/screenshots/04-state-error-demo.png)
+
+![Desktop NPV](docs/screenshots/05-desktop-npv.png)
+
+![Desktop V2Ray](docs/screenshots/06-desktop-v2ray.png)
+
+![Desktop DNS](docs/screenshots/07-desktop-dns.png)
+
+![Desktop Invite](docs/screenshots/08-desktop-invite.png)
+
+![Desktop Settings](docs/screenshots/09-desktop-settings.png)
+
+![Desktop About](docs/screenshots/10-desktop-about.png)
+
+### Mobile – English
+
+![Mobile home – connected](docs/screenshots/11-mobile-home-connected.png)
+
+![Mobile configs](docs/screenshots/12-mobile-configs.png)
+
+![Mobile DNS](docs/screenshots/13-mobile-dns.png)
+
+![Mobile settings](docs/screenshots/14-mobile-settings.png)
+
+### Windows – Persian (RTL)
+
+![Mobile home – Persian RTL](docs/screenshots/15-mobile-home-fa-rtl.png)
+
+![Desktop home – Persian RTL](docs/screenshots/16-desktop-home-fa-rtl.png)
+
+![Desktop DNS – Persian RTL](docs/screenshots/17-desktop-dns-fa-rtl.png)
 
 ## 📦 Installation
 
@@ -34,7 +69,7 @@
 - Official builds are authenticated with an **Ed25519 authorship signature**.
 - The **private key** is kept outside the repository and is never committed.
 - The **public key** is shipped inside the application.
-- Signing / verification is performed with `scripts/sign-release.mjs`.
+- Signing / verification is performed with the release signing workflow.
 
 ## 📄 Version
 
@@ -42,7 +77,7 @@
 
 ## 📄 License
 
-Released under the MIT License — see [LICENSE](https://github.com/rezguardapp/rez-guard/blob/main/LICENSE).
+Released under the MIT License.
 
 ## ✍️ Creator
 
@@ -54,11 +89,53 @@ Created by **Reza Donyavi** — [YouTube](https://www.youtube.com/@RezaDonyavi_T
 
 **Rez Guard** یک نرم‌افزار ویندوزی برای مدیریت و استفاده از فایل‌های کانفیگ VPN — از جمله فرمت‌های **NPV، NPVT و NPVS** — با پشتیبانی یکپارچه از **V2Ray** است.
 
+![رضا دنیوی – آرم شمشیر سایه‌سیاه Rez Guard](assets/rez-guard-cyber-shield-emblem.png)
+
 ## ✨ امکانات تأییدشده
 
 - پشتیبانی NPV / NPVT / NPVS — واردسازی آفلاین فایل‌های کانفیگ.
 - پشتیبانی V2Ray / Xray JSON — multi-protocol outbounds.
 - حالت Windows — TUN از طریق Wintun (نیازمند اجرای با Administrator).
+
+## 📸 اسکرین‌شات‌های واقعی
+
+### ویندوز – فارسی (RTL)
+
+![خانه‌ی دسکتاپ – قطع شده](docs/screenshots/01-desktop-home-disconnected.png)
+
+![خانه‌ی دسکتاپ – متصل](docs/screenshots/02-desktop-home-connected.png)
+
+![وضعیت – در حال اتصال (نمایشی)](docs/screenshots/03-state-connecting-demo.png)
+
+![وضعیت – خطا (نمایشی)](docs/screenshots/04-state-error-demo.png)
+
+![NPV در دسکتاپ](docs/screenshots/05-desktop-npv.png)
+
+![V2Ray در دسکتاپ](docs/screenshots/06-desktop-v2ray.png)
+
+![DNS در دسکتاپ](docs/screenshots/07-desktop-dns.png)
+
+![Invite در دسکتاپ](docs/screenshots/08-desktop-invite.png)
+
+![Settings در دسکتاپ](docs/screenshots/09-desktop-settings.png)
+
+![About در دسکتاپ](docs/screenshots/10-desktop-about.png)
+
+### موبایل – فارسی (RTL)
+
+![خانه‌ی موبایل – متصل](docs/screenshots/15-mobile-home-fa-rtl.png)
+
+![پیکربندی‌های موبایل](docs/screenshots/12-mobile-configs.png)
+
+![DNS موبایل](docs/screenshots/13-mobile-dns.png)
+
+![Settings موبایل](docs/screenshots/14-mobile-settings.png)
+
+### ویندوز – فارسی (RTL)
+
+![خانه‌ی دسکتاپ – فارسی RTL](docs/screenshots/16-desktop-home-fa-rtl.png)
+
+![DNS در دسکتاپ – فارسی RTL](docs/screenshots/17-desktop-dns-fa-rtl.png)
 
 ## 📦 نصب
 

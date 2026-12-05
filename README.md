@@ -199,14 +199,12 @@ Get-FileHash .\REZ-GUARD-2.17.0-x64-setup.exe -Algorithm SHA256
 
 ## 👤 سازنده Rez Guard
 
-<table>
-<tr>
-<td width="180" align="center" valign="top">
+<div align="center">
+
 <img src="assets/reza-donyavi.png" width="160" alt="Reza Donyavi — creator of Rez Guard">
-</td>
-<td valign="top">
 
 <h3>Reza Donyavi</h3>
+
 <p><strong>Creator &amp; Developer of Rez Guard</strong></p>
 
 <p dir="rtl">Rez Guard توسط رضا دنیوی با هدف ساده‌تر کردن نصب و استفاده از فایل‌های NPV، NPVT و NPVS در ویندوز توسعه داده شده است.</p>
@@ -217,9 +215,7 @@ Get-FileHash .\REZ-GUARD-2.17.0-x64-setup.exe -Algorithm SHA256
 <a href="https://donofa.com/rezadonyavi">Support</a>
 </p>
 
-</td>
-</tr>
-</table>
+</div>
 
 ## 📄 مجوز / License
 

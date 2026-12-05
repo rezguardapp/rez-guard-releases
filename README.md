@@ -11,19 +11,19 @@
 <p><strong>Download NPV for Windows</strong> — a desktop client for NPV, NPVT and NPVS profiles with integrated V2Ray / Xray support.</p>
 
 <p>
-<img src="https://img.shields.io/badge/version-2.17.0-1f6feb?style=flat-square" alt="Version 2.17.0">
+<img src="https://img.shields.io/badge/version-2.18.0-1f6feb?style=flat-square" alt="Version 2.18.0">
 <img src="https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows x64">
 <img src="https://img.shields.io/badge/license-Freeware%20Proprietary-7c3aed?style=flat-square" alt="Freeware Proprietary">
 <img src="https://img.shields.io/badge/signature-Ed25519-8250df?style=flat-square" alt="Ed25519 signature">
 </p>
 
 <p>
-<a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a>
+<a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.18.0/REZ-GUARD-2.18.0-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a>
 &nbsp;
-<a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a>
+<a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.18.0/REZ-GUARD-2.18.0-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a>
 </p>
 
-<p><sub>Windows x64 · v2.17.0 · <a href="https://github.com/rezguardapp/rez-guard-releases/releases/latest">همه انتشارها / All releases</a></sub></p>
+<p><sub>Windows x64 · v2.18.0 · <a href="https://github.com/rezguardapp/rez-guard-releases/releases/latest">همه انتشارها / All releases</a></sub></p>
 
 </div>
 
@@ -40,9 +40,9 @@
 
 <p>نصب معمولی روی ویندوز.</p>
 
-<p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a></p>
+<p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.18.0/REZ-GUARD-2.18.0-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a></p>
 
-<p><sub><code>REZ-GUARD-2.17.0-x64-setup.exe</code><br>حدود ۱۱۳ مگابایت</sub></p>
+<p><sub><code>REZ-GUARD-2.18.0-x64-setup.exe</code><br>حدود ۱۱۳ مگابایت</sub></p>
 
 </td>
 <td width="50%" valign="top" align="center">
@@ -52,9 +52,9 @@
 
 <p>بدون نصب؛ اجرای مستقیم.</p>
 
-<p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a></p>
+<p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.18.0/REZ-GUARD-2.18.0-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a></p>
 
-<p><sub><code>REZ-GUARD-2.17.0-x64-portable.exe</code><br>حدود ۱۱۳ مگابایت</sub></p>
+<p><sub><code>REZ-GUARD-2.18.0-x64-portable.exe</code><br>حدود ۱۱۳ مگابایت</sub></p>
 
 </td>
 </tr>
@@ -63,6 +63,12 @@
 <p align="center"><sub><strong>Installer</strong> برای نصب معمولی است و <strong>Portable</strong> بدون نصب اجرا می‌شود. هر دو برای <strong>Windows x64</strong> هستند · <a href="https://github.com/rezguardapp/rez-guard-releases/releases/latest">صفحه آخرین انتشار</a></sub></p>
 
 > **دانلود بدون حساب GitHub:** لینک‌های بالا مستقیم به فایل‌های Release هستند و برای دانلود به حساب GitHub نیاز ندارید.
+
+## ✨ نسخه 2.18.0
+
+**Rez Guard v2.18.0** — رفع باگ‌ها و بهبود پشتیبانی از فرمت‌های **NPVT** و **NPVS** در ویندوز.
+
+> این نسخه محور اصلی خود را هدف اصلی انتشار (رفع باگ NPVT/NPVS و بهبود پشتیبانی) قرار می‌دهد؛ موارد حقوقی و امنیتی در بخش اصلاحات تکمیلی این انتشار آورده شده است.
 
 ## ✨ امکانات اصلی
 
@@ -183,7 +189,7 @@
 **بررسی SHA-256 در PowerShell:**
 
 ```powershell
-Get-FileHash .\REZ-GUARD-2.17.0-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\REZ-GUARD-2.18.0-x64-setup.exe -Algorithm SHA256
 ```
 
 هش محاسبه‌شده را با `SHA256SUMS.txt` مقایسه کنید.
@@ -244,8 +250,8 @@ Rez Guard is a Windows desktop client for **NPV for Windows** workflows: import,
 
 | Build | File | Best for |
 |---|---|---|
-| **Installer** | [`REZ-GUARD-2.17.0-x64-setup.exe`](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-setup.exe) | Standard installation on Windows. |
-| **Portable** | [`REZ-GUARD-2.17.0-x64-portable.exe`](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-portable.exe) | Running without installation. |
+| **Installer** | [`REZ-GUARD-2.18.0-x64-setup.exe`](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.18.0/REZ-GUARD-2.18.0-x64-setup.exe) | Standard installation on Windows. |
+| **Portable** | [`REZ-GUARD-2.18.0-x64-portable.exe`](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.18.0/REZ-GUARD-2.18.0-x64-portable.exe) | Running without installation. |
 
 Both builds are for **Windows x64**. [Download the latest release →](https://github.com/rezguardapp/rez-guard-releases/releases/latest)
 
@@ -279,7 +285,7 @@ Both builds are for **Windows x64**. [Download the latest release →](https://g
 - Ed25519 is not Windows Authenticode. SmartScreen may still show a warning; reducing that warning requires a Code Signing certificate.
 
 ```powershell
-Get-FileHash .\REZ-GUARD-2.17.0-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\REZ-GUARD-2.18.0-x64-setup.exe -Algorithm SHA256
 ```
 
 ### Created by Reza Donyavi

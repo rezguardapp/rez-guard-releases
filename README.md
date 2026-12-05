@@ -38,7 +38,7 @@
 <h3>🧩 نسخه نصبی</h3>
 <p><strong>Installer</strong></p>
 
-<p>برای نصب معمولی روی ویندوز. برنامه نصب می‌شود و از منوی Start اجرا می‌شود.</p>
+<p>نصب معمولی روی ویندوز.</p>
 
 <p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a></p>
 
@@ -50,7 +50,7 @@
 <h3>🎒 نسخه پرتابل</h3>
 <p><strong>Portable</strong></p>
 
-<p>بدون نصب. فایل اجرایی را اجرا کنید؛ مناسب برای اجرا از فلش یا تست سریع.</p>
+<p>بدون نصب؛ اجرای مستقیم.</p>
 
 <p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.17.0/REZ-GUARD-2.17.0-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a></p>
 
@@ -60,7 +60,7 @@
 </tr>
 </table>
 
-<p align="center"><sub>هر دو نسخه برای <strong>Windows x64</strong> هستند · <a href="https://github.com/rezguardapp/rez-guard-releases/releases/latest">صفحه آخرین انتشار</a></sub></p>
+<p align="center"><sub><strong>Installer</strong> برای نصب معمولی است و <strong>Portable</strong> بدون نصب اجرا می‌شود. هر دو برای <strong>Windows x64</strong> هستند · <a href="https://github.com/rezguardapp/rez-guard-releases/releases/latest">صفحه آخرین انتشار</a></sub></p>
 
 > **دانلود بدون حساب GitHub:** لینک‌های بالا مستقیم به فایل‌های Release هستند و برای دانلود به حساب GitHub نیاز ندارید.
 

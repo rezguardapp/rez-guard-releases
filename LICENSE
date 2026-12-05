@@ -1,0 +1,129 @@
+REZ GUARD — END USER LICENSE AGREEMENT (EULA)
+Version 1.0 — Effective date: 2026-12-05
+
+Copyright © 2026 Reza Donyavi. All rights reserved.
+
+This is a proprietary freeware license, not an open-source license. Please read it before installing or using REZ GUARD.
+
+=== ENGLISH VERSION ===
+
+1. PRODUCT AND OWNER
+REZ GUARD ("the Software") is a Windows desktop application developed and owned by Reza Donyavi ("the Owner"). The Software includes the Rez Guard application, its name, logo, user interface, documentation, and any updates provided by the Owner. Third-party components included in or used by the Software are not owned by the Owner and are governed by their own licenses.
+
+2. LICENSE GRANT
+The Software is proprietary freeware. Subject to this EULA, the Owner grants you a limited, non-exclusive, non-transferable, royalty-free license to install and use the Software for your own personal, non-commercial use on devices that you own or control. No ownership rights are transferred to you. The source code of the Software is proprietary and is not licensed or provided to you under this EULA.
+
+3. WHAT YOU MAY DO
+You may:
+(a) install and use the Software on your own devices;
+(b) make a reasonable number of copies for personal backup, or for installing the Software on your own devices, provided that every copy is complete and includes this EULA and all third-party notices; and
+(c) use the features of the Software for lawful purposes.
+
+4. WHAT YOU MAY NOT DO
+Without the prior written permission of the Owner, you may not:
+(a) redistribute, publish, upload, share, sell, rent, lease, sublicense, or otherwise make the installer or the portable executable available to any third party;
+(b) charge any fee for the Software or for its distribution, or bundle the Software with paid products or services;
+(c) modify, adapt, translate, reverse engineer, decompile, disassemble, or create derivative works of the Software, except to the extent that applicable law expressly permits and that permission cannot be waived;
+(d) remove, alter, or obscure any copyright, trademark, license, or attribution notice;
+(e) rename the Software, replace its branding, or present it as another person's product;
+(f) use the Rez Guard name, logo, or other marks in a way that suggests endorsement or affiliation without written permission; or
+(g) use the Software to violate applicable laws or the rights of others.
+
+5. THIRD-PARTY COMPONENTS
+The Software includes or uses third-party components, including sing-box (GPL-3.0-or-later with an additional name-use clause), Wintun (WireGuard LLC Prebuilt Binaries License), open-source npm packages, Electron and Chromium. Those components are governed exclusively by their own licenses. Nothing in this EULA restricts, limits, or replaces your rights under those licenses, or imposes additional restrictions on those components. See THIRD-PARTY-NOTICES.txt and the licenses folder for details.
+
+6. SOURCE CODE OF THIRD-PARTY COMPONENTS
+The source code for sing-box version 1.14.6 and the corresponding source-offer information are available as described in THIRD-PARTY-NOTICES.txt and the licenses folder. This does not make the source code of Rez Guard available.
+
+7. UPDATES
+The Owner may provide updates at his discretion. Updates may be governed by this EULA or by an updated EULA presented with the update. The Owner is not obligated to provide support, updates, or continued availability.
+
+8. NETWORK CONNECTIONS
+The Software makes network connections as needed for its features, for example to download third-party components or to connect to the VPN server that you configure. Your use of third-party services and VPN servers is governed by their own terms and privacy practices.
+
+9. TERMINATION
+This EULA terminates automatically if you breach any of its terms. On termination, you must stop using the Software and delete all copies in your possession or control. Sections 2, 4, 5, 10, 11, 12, and 13 survive termination.
+
+10. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT ANY WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, SECURITY, ACCURACY, OR UNINTERRUPTED OR ERROR-FREE OPERATION. YOU USE THE SOFTWARE AT YOUR OWN RISK. Some jurisdictions do not allow the exclusion of certain warranties; in those jurisdictions, the exclusions apply only to the maximum extent permitted by law, and your mandatory statutory rights remain unaffected.
+
+11. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE OWNER SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, REVENUE, OR BUSINESS, ARISING OUT OF OR RELATED TO THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. THE OWNER'S TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THE SOFTWARE SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE SOFTWARE (WHICH IS ZERO), OR THE MINIMUM AMOUNT REQUIRED BY APPLICABLE LAW. Nothing in this EULA excludes liability that cannot be excluded under applicable law.
+
+12. GOVERNING LAW AND JURISDICTION
+[PENDING OWNER / LEGAL REVIEW: the governing law and the courts with jurisdiction are not stated in this version. The Owner must confirm them before the public release of version 2.18.0. Until they are confirmed, nothing in this section limits any mandatory rights or protections available to you under the law that applies to you.]
+
+13. CONTACT AND WRITTEN PERMISSION
+For permission requests, licensing questions, or reports of unauthorized distribution, contact the Owner:
+Telegram: https://t.me/RezaDonyavi
+YouTube: https://www.youtube.com/@RezaDonyavi_TV
+
+14. ENTIRE AGREEMENT; LANGUAGE
+This EULA and the third-party notices are the entire agreement between you and the Owner regarding the Software. If any provision is held unenforceable, the remaining provisions remain in effect. This EULA is provided in English and Persian. If there is a conflict between the two versions, the English version prevails, except where mandatory local law requires otherwise.
+
+By installing, copying, or using the Software, you acknowledge that you have read and agree to this EULA.
+
+=== PERSIAN VERSION ===
+
+توافق‌نامه مجوز کاربر نهایی REZ GUARD
+نسخه ۱.۰ — تاریخ اجرا: ۲۰۲۶-۱۲-۰۵
+
+© ۲۰۲۶ رضا دنیوی. تمامی حقوق محفوظ است.
+
+این مجوز یک مجوز اختصاصی (Proprietary) برای نرم‌افزار رایگان است، نه مجوز متن‌باز. لطفاً پیش از نصب یا استفاده از REZ GUARD آن را بخوانید.
+
+۱. محصول و مالک
+REZ GUARD («نرم‌افزار») یک برنامه دسکتاپ ویندوزی است که توسط رضا دنیوی («مالک») توسعه یافته و متعلق به اوست. نرم‌افزار شامل برنامه Rez Guard، نام، لوگو، رابط کاربری، مستندات و هر به‌روزرسانی ارائه‌شده توسط مالک است. اجزای شخص ثالثی که در نرم‌افزار گنجانده شده‌اند یا توسط آن استفاده می‌شوند، متعلق به مالک نیستند و تابع مجوزهای خودشان هستند.
+
+۲. اعطای مجوز
+نرم‌افزار یک نرم‌افزار رایگان اختصاصی است. مشروط به رعایت این توافق‌نامه، مالک به شما مجوز محدود، غیرانحصاری، غیرقابل‌انتقال و بدون حق امتیاز می‌دهد تا نرم‌افزار را برای استفاده شخصی و غیرتجاری خودتان روی دستگاه‌هایی که مالک یا کنترل‌کننده آن‌ها هستید نصب و استفاده کنید. هیچ حق مالکیتی به شما منتقل نمی‌شود. کد منبع نرم‌افزار اختصاصی است و بر اساس این توافق‌نامه به شما مجوز داده نمی‌شود و در اختیار شما قرار نمی‌گیرد.
+
+۳. کارهایی که مجاز هستید انجام دهید
+شما مجاز هستید:
+(الف) نرم‌افزار را روی دستگاه‌های خودتان نصب و استفاده کنید؛
+(ب) تعداد معقولی نسخه برای پشتیبان‌گیری شخصی یا نصب نرم‌افزار روی دستگاه‌های خودتان تهیه کنید، به شرطی که هر نسخه کامل باشد و این توافق‌نامه و همه اطلاعیه‌های شخص ثالث را همراه داشته باشد؛
+(ج) از امکانات نرم‌افزار برای اهداف قانونی استفاده کنید.
+
+۴. کارهایی که مجاز نیستید انجام دهید
+بدون اجازه کتبی قبلی مالک، مجاز نیستید:
+(الف) فایل نصب یا نسخه Portable را بازتوزیع، منتشر، آپلود، به اشتراک بگذارید، بفروشید، اجاره دهید یا به هر شکل در اختیار شخص ثالث قرار دهید؛
+(ب) برای نرم‌افزار یا توزیع آن هیچ مبلغی دریافت کنید یا نرم‌افزار را با محصولات یا خدمات پولی همراه کنید؛
+(ج) نرم‌افزار را تغییر دهید، اقتباس کنید، ترجمه کنید، مهندسی معکوس کنید، دی‌کامپایل یا دیس‌اسمبل کنید یا اثر مشتق ایجاد کنید، مگر در حدی که قانون قابل اعمال صریحاً اجازه داده باشد و آن اجازه قابل اسقاط نباشد؛
+(د) هر اطلاعیه کپی‌رایت، علامت تجاری، مجوز یا اعتباردهی را حذف، تغییر یا پنهان کنید؛
+(ه) نرم‌افزار را تغییر نام دهید، برند آن را جایگزین کنید یا آن را به‌عنوان محصول شخص دیگری معرفی کنید؛
+(و) از نام، لوگو یا سایر علائم Rez Guard به شکلی استفاده کنید که بدون اجازه کتبی، تأیید یا وابستگی را القا کند؛
+(ز) از نرم‌افزار برای نقض قوانین قابل اعمال یا حقوق دیگران استفاده کنید.
+
+۵. اجزای شخص ثالث
+نرم‌افزار شامل یا استفاده‌کننده از اجزای شخص ثالث است، از جمله sing-box (GPL-3.0-or-later همراه با بند اضافی استفاده از نام)، Wintun (مجوز Prebuilt Binaries شرکت WireGuard LLC)، بسته‌های npm متن‌باز، Electron و Chromium. این اجزا منحصراً تابع مجوزهای خودشان هستند. هیچ بخشی از این توافق‌نامه حقوق شما تحت آن مجوزها را محدود، تضعیف یا جایگزین نمی‌کند و محدودیت اضافه‌ای بر آن اجزا تحمیل نمی‌کند. برای جزئیات به THIRD-PARTY-NOTICES.txt و پوشه licenses مراجعه کنید.
+
+۶. کد منبع اجزای شخص ثالث
+کد منبع sing-box نسخه ۱.۱۴.۶ و اطلاعات مربوط به ارائه سورس، مطابق توضیح در THIRD-PARTY-NOTICES.txt و پوشه licenses در دسترس است. این موضوع به معنی در دسترس قرار گرفتن کد منبع Rez Guard نیست.
+
+۷. به‌روزرسانی‌ها
+مالک می‌تواند به تشخیص خود به‌روزرسانی ارائه دهد. به‌روزرسانی‌ها ممکن است تابع این توافق‌نامه یا توافق‌نامه به‌روزشده‌ای باشند که همراه به‌روزرسانی ارائه می‌شود. مالک متعهد به ارائه پشتیبانی، به‌روزرسانی یا ادامه دسترس‌پذیری نیست.
+
+۸. اتصالات شبکه
+نرم‌افزار برای امکانات خود به اتصال شبکه نیاز دارد؛ برای مثال برای دریافت اجزای شخص ثالث یا اتصال به سرور VPN که خودتان پیکربندی می‌کنید. استفاده شما از خدمات شخص ثالث و سرورهای VPN تابع شرایط و رویه‌های حریم خصوصی خودشان است.
+
+۹. خاتمه
+در صورت نقض هر یک از شرایط این توافق‌نامه، این توافق‌نامه به‌طور خودکار خاتمه می‌یابد. پس از خاتمه، باید استفاده از نرم‌افزار را متوقف کنید و همه نسخه‌های موجود در اختیار یا کنترل خود را حذف کنید. بخش‌های ۲، ۴، ۵، ۱۰، ۱۱، ۱۲ و ۱۳ پس از خاتمه معتبر باقی می‌مانند.
+
+۱۰. سلب ضمانت
+نرم‌افزار «همان‌گونه که هست» و «همان‌گونه که در دسترس است» ارائه می‌شود، بدون هیچ ضمانتی، صریح یا ضمنی، از جمله ضمانت قابلیت تجاری، تناسب برای هدف خاص، مالکیت، عدم نقض حقوق، امنیت، دقت یا عملکرد بدون وقفه یا بدون خطا. استفاده از نرم‌افزار با مسئولیت خود شماست. برخی حوزه‌های قضایی سلب برخی ضمانت‌ها را مجاز نمی‌دانند؛ در آن حوزه‌ها این سلب مسئولیت فقط در حداکثر حد مجاز قانون اعمال می‌شود و حقوق قانونی الزامی شما تحت تأثیر قرار نمی‌گیرد.
+
+۱۱. محدودیت مسئولیت
+تا حداکثر حد مجاز قانون قابل اعمال، مالک در قبال هیچ خسارت غیرمستقیم، اتفاقی، ویژه، تبعی یا تنبیهی، یا از دست رفتن داده، سود، درآمد یا کسب‌وکار که ناشی از نرم‌افزار یا مرتبط با آن باشد، مسئول نیست، حتی اگر از احتمال چنین خساراتی مطلع شده باشد. کل مسئولیت مجموع مالک در قبال همه ادعاهای مرتبط با نرم‌افزار از مبلغی که شما برای نرم‌افزار پرداخت کرده‌اید (که صفر است) یا حداقل مبلغی که قانون قابل اعمال الزام می‌کند، بیشتر نخواهد بود. هیچ بخشی از این توافق‌نامه مسئولیتی را که طبق قانون قابل اعمال قابل سلب نیست، سلب نمی‌کند.
+
+۱۲. قانون حاکم و صلاحیت قضایی
+[در انتظار تأیید مالک / بررسی حقوقی: قانون حاکم و دادگاه‌های صالح در این نسخه مشخص نشده‌اند. مالک باید پیش از انتشار عمومی نسخه ۲.۱۸.۰ آن‌ها را تأیید کند. تا زمان تأیید، هیچ بخشی از این بند حقوق یا حمایت‌های الزامی شما را تحت قانونی که بر شما اعمال می‌شود محدود نمی‌کند.]
+
+۱۳. ارتباط و اجازه کتبی
+برای درخواست اجازه، پرسش‌های مجوز یا گزارش توزیع غیرمجاز، با مالک تماس بگیرید:
+تلگرام: https://t.me/RezaDonyavi
+یوتیوب: https://www.youtube.com/@RezaDonyavi_TV
+
+۱۴. کل توافق؛ زبان
+این توافق‌نامه و اطلاعیه‌های شخص ثالث، کل توافق بین شما و مالک در مورد نرم‌افزار است. اگر هر بخشی غیرقابل اجرا تشخیص داده شود، بقیه بخش‌ها معتبر باقی می‌مانند. این توافق‌نامه به انگلیسی و فارسی ارائه شده است. در صورت تعارض بین دو نسخه، نسخه انگلیسی حاکم است، مگر آنکه قانون الزامی محلی طور دیگری مقرر کند.
+
+با نصب، کپی یا استفاده از نرم‌افزار، تأیید می‌کنید که این توافق‌نامه را خوانده‌اید و با آن موافق هستید.

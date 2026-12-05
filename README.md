@@ -13,7 +13,7 @@
 <p>
 <img src="https://img.shields.io/badge/version-2.17.0-1f6feb?style=flat-square" alt="Version 2.17.0">
 <img src="https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows x64">
-<img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT License">
+<img src="https://img.shields.io/badge/license-Freeware%20Proprietary-7c3aed?style=flat-square" alt="Freeware Proprietary">
 <img src="https://img.shields.io/badge/signature-Ed25519-8250df?style=flat-square" alt="Ed25519 signature">
 </p>
 
@@ -219,9 +219,16 @@ Get-FileHash .\REZ-GUARD-2.17.0-x64-setup.exe -Algorithm SHA256
 
 ## 📄 مجوز / License
 
-Released under the MIT License.
+REz Guard is **Freeware Proprietary** — not MIT and not open source.
+
+- Free personal use on devices you own or control is permitted.
+- Redistribution, resale, renaming, modified builds and removal of notices require prior written permission from Reza Donyavi.
+- The full bilingual End User License Agreement (EULA) is published in the repository as [LICENSE](LICENSE).
+
+Third-party components keep their own licenses: see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) and the [`licenses/`](licenses/) folder.
 
 ---
+
 
 <div align="center">
 
@@ -283,4 +290,4 @@ Rez Guard is developed by **Reza Donyavi** to make installing and using NPV, NPV
 
 ### License
 
-Released under the MIT License.
+Rez Guard is **Freeware Proprietary** — not MIT and not open source. The full bilingual End User License Agreement (EULA) is published as [LICENSE](LICENSE); third-party notices are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).

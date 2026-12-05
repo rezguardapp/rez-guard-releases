@@ -1,0 +1,143 @@
+REZ GUARD 2.18.0 — THIRD-PARTY NOTICES
+Effective date: 2026-12-05
+Copyright © 2026 Reza Donyavi. All rights reserved.
+
+This file lists the third-party components included in or used by REZ GUARD and the
+licenses that govern them. It is provided for transparency and attribution. It does not
+change the license of REZ GUARD itself: REZ GUARD is proprietary freeware, and its End
+User License Agreement is in LICENSE.txt (also shown during installation and at first
+run of the portable build).
+
+Nothing in this file restricts rights that the applicable third-party license grants you
+for that third-party component. The third-party licenses do not grant you any rights to
+the REZ GUARD source code, name, logo, user interface or other proprietary materials.
+
+================================================================================
+1. REZ GUARD (PROPRIETARY FREEWARE)
+================================================================================
+REZ GUARD is Copyright © 2026 Reza Donyavi. It is licensed, not sold, under the REZ GUARD
+End User License Agreement (EULA) in LICENSE.txt. The EULA permits free personal use on
+devices you own or control and prohibits redistribution, resale, renaming, modified
+builds and removal of notices without prior written permission.
+
+License document: LICENSE.txt (bundled in the application resources).
+Contact: https://t.me/RezaDonyavi  ·  https://www.youtube.com/@RezaDonyavi_TV
+
+================================================================================
+2. SING-BOX 1.14.6
+================================================================================
+Project: sing-box
+Copyright: Copyright (C) 2022 by nekohasekai <contact-sagernet@sekai.icu>
+Upstream: https://github.com/SagerNet/sing-box
+Version shipped: 1.14.6
+Revision: a713aee3058f97f3facc98e85244a3e73c82dca1
+License: GNU General Public License, version 3 or later (GPL-3.0-or-later), with the
+additional name-use clause reproduced in the sing-box license file.
+
+The sing-box binary is distributed unmodified as part of REZ GUARD. REZ GUARD invokes it
+as a separate process and does not link it into the REZ GUARD application code.
+
+License texts bundled with REZ GUARD:
+  licenses/sing-box-LICENSE.txt — sing-box copyright, GPL notice and name-use clause
+  licenses/GPL-3.0.txt          — full GNU General Public License version 3
+
+Corresponding source code for sing-box 1.14.6:
+  https://github.com/SagerNet/sing-box/tree/v1.14.6
+  https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.6.tar.gz
+  SHA-256 of the official source archive:
+  46ba93259c6e3301f85a7b492aa9c061157ed215da52f1b7d73b0f4cdf9c809d
+
+The source code of REZ GUARD is proprietary and is not part of the sing-box source.
+
+================================================================================
+3. WINTUN 0.14.1 (PREBUILT BINARIES)
+================================================================================
+Project: Wintun
+Copyright: Copyright (C) WireGuard LLC. All rights reserved.
+Upstream: https://www.wintun.net/  ·  https://github.com/WireGuard/wintun
+Version shipped: 0.14.1
+License: Wintun Prebuilt Binaries License (included in full as
+licenses/wintun-prebuilt-license.txt).
+
+REZ GUARD ships the unmodified wintun.dll from the official 0.14.1 build and uses only
+its documented API through sing-box. The Wintun copyright and license notices are kept
+with the distributed DLL and in this notice file. The Wintun license forbids reselling
+the DLL as a standalone product and forbids removing its proprietary notices.
+
+SHA-256 of the shipped wintun.dll:
+  e5da8447dc2c320edc0fc52fa01885c103de8c118481f683643cacc3220dafce
+SHA-256 of the official wintun-0.14.1.zip:
+  07c256185d6ee3652e09fa55c0b673e2624b565e02c4b9091c79ca7d2f24ef51
+
+================================================================================
+4. ELECTRON, CHROMIUM AND NODE.JS
+================================================================================
+REZ GUARD is built with Electron. Electron is Copyright (c) Electron contributors and
+Copyright (c) 2013-2020 GitHub Inc., licensed under the MIT License. Electron bundles
+Chromium components under their own BSD-style and other licenses, and Node.js
+components under the Node.js license.
+
+The Electron and Chromium license files are included in the installed application
+folder by the packaging tool:
+  LICENSE.electron.txt
+  LICENSES.chromium.html
+
+These files are also present in the application resources of the portable build.
+
+================================================================================
+5. NPM PRODUCTION DEPENDENCIES
+================================================================================
+REZ GUARD includes open-source npm packages in its application bundle. The production
+dependency inventory (package name, version and declared license) is provided as:
+  licenses/npm-packages.txt
+
+The corresponding package license files are included inside the application archive
+(resources/app.asar under node_modules/<package>/LICENSE*). The inventory is generated
+from package-lock.json and checked at build time by scripts/verify-licenses.mjs.
+
+Most packages use the MIT License, ISC License, Blue Oak Model License 1.0.0, SIL Open
+Font License 1.1, Apache License 2.0, the Unlicense or the BSD Zero Clause License. Those
+licenses permit redistribution in binary form provided that their copyright and
+permission notices are retained. The notices are retained in the package license files
+and/or in this file.
+
+One package, bplist-parser 0.3.2, does not include a separate license file in its npm
+tarball. Its MIT license text is reproduced below.
+
+--------------------------------------------------------------------------------
+bplist-parser 0.3.2 — MIT License
+Copyright (c) 2012 Near Infinity Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this
+software and associated documentation files (the "Software"), to deal in the Software
+without restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT
+OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+--------------------------------------------------------------------------------
+
+================================================================================
+6. SOURCE, ATTRIBUTION AND CONTACT
+================================================================================
+Source links for the principal third-party components:
+  sing-box: https://github.com/SagerNet/sing-box
+  Wintun:   https://github.com/WireGuard/wintun  ·  https://www.wintun.net/
+  Electron: https://github.com/electron/electron
+  Chromium: https://www.chromium.org/
+
+For questions about third-party components, or to report a missing attribution, contact
+the Owner: https://t.me/RezaDonyavi
+
+The owner has prepared this notice file in good faith. Legal questions about source
+offers, governing law and enforceability of the REZ GUARD EULA remain subject to review
+by the owner and a qualified lawyer before public release.

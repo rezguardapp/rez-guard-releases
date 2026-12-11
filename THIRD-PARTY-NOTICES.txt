@@ -1,4 +1,4 @@
-REZ GUARD 2.18.0 — THIRD-PARTY NOTICES
+REZ GUARD 2.19 — THIRD-PARTY NOTICES
 Effective date: 2026-12-05
 Copyright © 2026 Reza Donyavi. All rights reserved.
 

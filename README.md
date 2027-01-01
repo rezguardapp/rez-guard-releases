@@ -18,12 +18,12 @@
 </p>
 
 <p>
-<a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.19/REZ-GUARD-2.19-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a>
+<a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.20.0/REZ-GUARD-2.20-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a>
 &nbsp;
-<a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.19/REZ-GUARD-2.19-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a>
+<a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.20.0/REZ-GUARD-2.20-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a>
 </p>
 
-<p><sub>Windows x64 · v2.19 · <a href="https://github.com/rezguardapp/rez-guard-releases/releases/latest">همه انتشارها / All releases</a></sub></p>
+<p><sub>Windows x64 · v2.20 · <a href="https://github.com/rezguardapp/rez-guard-releases/releases/latest">همه انتشارها / All releases</a></sub></p>
 
 </div>
 
@@ -40,9 +40,9 @@
 
 <p>نصب معمولی روی ویندوز.</p>
 
-<p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.19/REZ-GUARD-2.19-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a></p>
+<p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.20.0/REZ-GUARD-2.20-x64-setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download Installer"></a></p>
 
-<p><sub><code>REZ-GUARD-2.19-x64-setup.exe</code><br>حدود ۱۱۳ مگابایت</sub></p>
+<p><sub><code>REZ-GUARD-2.20-x64-setup.exe</code><br>حدود ۱۱۳ مگابایت</sub></p>
 
 </td>
 <td width="50%" valign="top" align="center">
@@ -52,9 +52,9 @@
 
 <p>بدون نصب؛ اجرای مستقیم.</p>
 
-<p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.19/REZ-GUARD-2.19-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a></p>
+<p><a href="https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.20.0/REZ-GUARD-2.20-x64-portable.exe"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-0f766e?style=for-the-badge&logo=windows&logoColor=white" alt="Download Portable"></a></p>
 
-<p><sub><code>REZ-GUARD-2.19-x64-portable.exe</code><br>حدود ۱۱۳ مگابایت</sub></p>
+<p><sub><code>REZ-GUARD-2.20-x64-portable.exe</code><br>حدود ۱۱۳ مگابایت</sub></p>
 
 </td>
 </tr>
@@ -66,7 +66,7 @@
 
 ## ✨ نسخه 2.19
 
-**Rez Guard v2.19** — دروازه پذیرش EULA، به‌روزرسانی از GitHub و رفع هشدار دستکاری کاذب.
+**Rez Guard v2.20** — دروازه پذیرش EULA، به‌روزرسانی از GitHub و رفع هشدار دستکاری کاذب.
 
 > پیش از نصب و اجرای برنامه باید متن مجوز (EULA v1.1) را صریحاً بپذیرید؛ نصب سایلنت بدون `--accept-eula` انجام نمی‌شود.
 
@@ -194,7 +194,7 @@
 **بررسی SHA-256 در PowerShell:**
 
 ```powershell
-Get-FileHash .\REZ-GUARD-2.19-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\REZ-GUARD-2.20-x64-setup.exe -Algorithm SHA256
 ```
 
 هش محاسبه‌شده را با `SHA256SUMS.txt` مقایسه کنید.
@@ -255,8 +255,8 @@ Rez Guard is a Windows desktop client for **NPV for Windows** workflows: import,
 
 | Build | File | Best for |
 |---|---|---|
-| **Installer** | [`REZ-GUARD-2.19-x64-setup.exe`](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.19/REZ-GUARD-2.19-x64-setup.exe) | Standard installation on Windows. |
-| **Portable** | [`REZ-GUARD-2.19-x64-portable.exe`](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.19/REZ-GUARD-2.19-x64-portable.exe) | Running without installation. |
+| **Installer** | [`REZ-GUARD-2.20-x64-setup.exe`](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.20.0/REZ-GUARD-2.20-x64-setup.exe) | Standard installation on Windows. |
+| **Portable** | [`REZ-GUARD-2.20-x64-portable.exe`](https://github.com/rezguardapp/rez-guard-releases/releases/download/v2.20.0/REZ-GUARD-2.20-x64-portable.exe) | Running without installation. |
 
 Both builds are for **Windows x64**. [Download the latest release →](https://github.com/rezguardapp/rez-guard-releases/releases/latest)
 
@@ -297,7 +297,7 @@ Both builds are for **Windows x64**. [Download the latest release →](https://g
 - Ed25519 is not Windows Authenticode. SmartScreen may still show a warning; reducing that warning requires a Code Signing certificate.
 
 ```powershell
-Get-FileHash .\REZ-GUARD-2.19-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\REZ-GUARD-2.20-x64-setup.exe -Algorithm SHA256
 ```
 
 ### Created by Reza Donyavi

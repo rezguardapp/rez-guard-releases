@@ -1,6 +1,6 @@
-REZ GUARD 2.19 — THIRD-PARTY NOTICES
+REZ GUARD 2.20 â€” THIRD-PARTY NOTICES
 Effective date: 2026-12-05
-Copyright © 2026 Reza Donyavi. All rights reserved.
+Copyright Â© 2026 Reza Donyavi. All rights reserved.
 
 This file lists the third-party components included in or used by REZ GUARD and the
 licenses that govern them. It is provided for transparency and attribution. It does not
@@ -15,13 +15,13 @@ the REZ GUARD source code, name, logo, user interface or other proprietary mater
 ================================================================================
 1. REZ GUARD (PROPRIETARY FREEWARE)
 ================================================================================
-REZ GUARD is Copyright © 2026 Reza Donyavi. It is licensed, not sold, under the REZ GUARD
+REZ GUARD is Copyright Â© 2026 Reza Donyavi. It is licensed, not sold, under the REZ GUARD
 End User License Agreement (EULA) in LICENSE.txt. The EULA permits free personal use on
 devices you own or control and prohibits redistribution, resale, renaming, modified
 builds and removal of notices without prior written permission.
 
 License document: LICENSE.txt (bundled in the application resources).
-Contact: https://t.me/RezaDonyavi  ·  https://www.youtube.com/@RezaDonyavi_TV
+Contact: https://t.me/RezaDonyavi  Â·  https://www.youtube.com/@RezaDonyavi_TV
 
 ================================================================================
 2. SING-BOX 1.14.6
@@ -38,8 +38,8 @@ The sing-box binary is distributed unmodified as part of REZ GUARD. REZ GUARD in
 as a separate process and does not link it into the REZ GUARD application code.
 
 License texts bundled with REZ GUARD:
-  licenses/sing-box-LICENSE.txt — sing-box copyright, GPL notice and name-use clause
-  licenses/GPL-3.0.txt          — full GNU General Public License version 3
+  licenses/sing-box-LICENSE.txt â€” sing-box copyright, GPL notice and name-use clause
+  licenses/GPL-3.0.txt          â€” full GNU General Public License version 3
 
 Corresponding source code for sing-box 1.14.6:
   https://github.com/SagerNet/sing-box/tree/v1.14.6
@@ -54,7 +54,7 @@ The source code of REZ GUARD is proprietary and is not part of the sing-box sour
 ================================================================================
 Project: Wintun
 Copyright: Copyright (C) WireGuard LLC. All rights reserved.
-Upstream: https://www.wintun.net/  ·  https://github.com/WireGuard/wintun
+Upstream: https://www.wintun.net/  Â·  https://github.com/WireGuard/wintun
 Version shipped: 0.14.1
 License: Wintun Prebuilt Binaries License (included in full as
 licenses/wintun-prebuilt-license.txt).
@@ -105,7 +105,7 @@ One package, bplist-parser 0.3.2, does not include a separate license file in it
 tarball. Its MIT license text is reproduced below.
 
 --------------------------------------------------------------------------------
-bplist-parser 0.3.2 — MIT License
+bplist-parser 0.3.2 â€” MIT License
 Copyright (c) 2012 Near Infinity Corporation
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this
@@ -127,11 +127,34 @@ OTHER DEALINGS IN THE SOFTWARE.
 --------------------------------------------------------------------------------
 
 ================================================================================
-6. SOURCE, ATTRIBUTION AND CONTACT
+6. XRAY-CORE 26.12.31 (PREBUILT BINARIES)
+================================================================================
+Project: Xray-core (XTLS/Xray-core)
+Copyright: Copyright (C) 2021 Xray developers and contributors.
+Upstream: https://github.com/XTLS/Xray-core
+Version shipped: 26.12.31 (Windows/amd64, `xray.exe`)
+Revision: b1ed35b (go1.27.5 windows/amd64)
+License: Mozilla Public License, version 2.0 (MPL-2.0)
+
+Xray-core is the transport engine used for profiles with the XHTTP transport (formerly
+SplitHTTP), which sing-box does not implement. REZ GUARD invokes the shipped Xray-core
+binary as a separate process on a loopback SOCKS port and does not link it into its own
+application code. The binary is distributed unmodified apart from the executable name.
+
+License text bundled with REZ GUARD:
+  licenses/xray-LICENSE.txt â€” Mozilla Public License Version 2.0
+
+Corresponding source code for Xray-core 26.12.31:
+  https://github.com/XTLS/Xray-core/tree/v26.12.31
+  https://github.com/XTLS/Xray-core/archive/refs/tags/v26.12.31.tar.gz
+
+================================================================================
+7. SOURCE, ATTRIBUTION AND CONTACT
 ================================================================================
 Source links for the principal third-party components:
   sing-box: https://github.com/SagerNet/sing-box
-  Wintun:   https://github.com/WireGuard/wintun  ·  https://www.wintun.net/
+  Xray-core: https://github.com/XTLS/Xray-core
+  Wintun:   https://github.com/WireGuard/wintun  Â·  https://www.wintun.net/
   Electron: https://github.com/electron/electron
   Chromium: https://www.chromium.org/
 

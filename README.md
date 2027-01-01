@@ -8,7 +8,7 @@
 
 <p dir="rtl"><strong>نصب، اجرا و مدیریت فایل‌های NPV، NPVT و NPVS در ویندوز با Rez Guard</strong></p>
 
-<p><strong>Download NPV for Windows</strong> — a desktop client for NPV, NPVT and NPVS profiles with integrated V2Ray / Xray support.</p>
+<p><strong>Download NPV for Windows</strong> — a desktop client for NPV, NPVT and NPVS profiles with integrated V2Ray / Xray (including Xhttp) support.</p>
 
 <p>
 <img src="https://img.shields.io/badge/version-2.20-1f6feb?style=flat-square" alt="Version 2.20">
@@ -80,7 +80,7 @@
 <div dir="rtl">
 
 - **پشتیبانی NPV / NPVT / NPVS** — واردکردن آفلاین فایل‌های `.npv`، `.npvt` و `.npvs` با Drag & Drop؛ فایل‌های نامعتبر با نام و دلیل گزارش می‌شوند.
-- **پشتیبانی V2Ray / Xray** — از VLESS (شامل REALITY)، VMess، Trojan، Shadowsocks، Hysteria2، WireGuard، SSH، SOCKS، HTTP، DNSTT و Xray JSON.
+- **پشتیبانی V2Ray / Xray (including Xhttp)** — از VLESS (شامل REALITY)، VMess، Trojan، Shadowsocks، Hysteria2، WireGuard، SSH، SOCKS، HTTP، DNSTT و Xray JSON.
 - **مدیریت کانفیگ** — واردکردن، مرتب‌سازی، تست پینگ و اتصال از یک برنامه؛ حذف کانفیگ‌های غیرفعال با تأیید.
 - **اتصال هوشمند** — انتخاب سریع‌ترین کانفیگ با تست پینگ واقعی و تأیید عبور ترافیک؛ جابه‌جایی خودکار اگر سرور از کار بیفتد.
 - **پایش زنده** — ترافیک، پینگ، لاگ‌ها، آیکون سیستم‌ترای و تم روشن/تاریک.
@@ -131,7 +131,7 @@
 </td>
 <td width="50%" align="center" valign="top">
 <a href="docs/screenshots/06-desktop-v2ray.png"><img src="docs/screenshots/06-desktop-v2ray.png" width="480" alt="Rez Guard V2Ray configuration files"></a>
-<br><sub><strong>V2Ray / Xray</strong> — config files<br>کانفیگ‌های V2Ray</sub>
+<br><sub><strong>V2Ray / Xray (including Xhttp)</strong> — config files<br>کانفیگ‌های V2Ray</sub>
 </td>
 </tr>
 <tr>
@@ -175,7 +175,7 @@
 
 1. **دانلود** — نسخه نصبی یا پرتابل را از بخش دانلود بگیرید.
 2. **اجرا** — فایل نصبی را نصب و اجرا کنید، یا فایل پرتابل را مستقیم اجرا کنید.
-3. **واردکردن کانفیگ** — در صفحه NPV/S/T دکمه Import را بزنید یا فایل `.npv`، `.npvt` یا `.npvs` را روی صفحه Drag & Drop کنید. کانفیگ‌های V2Ray / Xray JSON هم در تب V2Ray قابل واردکردن هستند.
+3. **واردکردن کانفیگ** — در صفحه NPV/S/T دکمه Import را بزنید یا فایل `.npv`، `.npvt` یا `.npvs` را روی صفحه Drag & Drop کنید. کانفیگ‌های V2Ray / Xray (including Xhttp) JSON هم در تب V2Ray قابل واردکردن هستند.
 4. **اتصال** — یک کانفیگ را انتخاب کنید و دکمه Power را بزنید. برای حالت TUN برنامه را با Administrator اجرا کنید.
 
 </div>
@@ -245,13 +245,13 @@ Third-party components keep their own licenses: see [THIRD-PARTY-NOTICES.txt](TH
 
 ## Rez Guard for Windows
 
-<strong>NPV / NPVT / NPVS client for Windows — with V2Ray / Xray support.</strong>
+<strong>NPV / NPVT / NPVS client for Windows — with V2Ray / Xray (including Xhttp) support.</strong>
 
 </div>
 
 ### Download NPV for Windows
 
-Rez Guard is a Windows desktop client for **NPV for Windows** workflows: import, organize and connect **NPV**, **NPVT** and **NPVS** configuration files, plus **V2Ray / Xray** JSON profiles. It is built for users who need an **NPV client for Windows** that also handles **NPVT** and **NPVS** profiles.
+Rez Guard is a Windows desktop client for **NPV for Windows** workflows: import, organize and connect **NPV**, **NPVT** and **NPVS** configuration files, plus **V2Ray / Xray (including Xhttp)** JSON profiles. It is built for users who need an **NPV client for Windows** that also handles **NPVT** and **NPVS** profiles.
 
 | Build | File | Best for |
 |---|---|---|
@@ -270,7 +270,7 @@ Both builds are for **Windows x64**. [Download the latest release →](https://g
 ### Features
 
 - **NPV / NPVT / NPVS** — offline import of `.npv`, `.npvt` and `.npvs` files with drag & drop and validation feedback.
-- **V2Ray / Xray for Windows** — VLESS (including REALITY), VMess, Trojan, Shadowsocks, Hysteria2, WireGuard, SSH, SOCKS, HTTP, DNSTT and Xray JSON.
+- **V2Ray / Xray (including Xhttp) for Windows** — VLESS (including REALITY), VMess, Trojan, Shadowsocks, Hysteria2, WireGuard, SSH, SOCKS, HTTP, DNSTT and Xray JSON.
 - **Config management** — import, organize, ping-test and connect from one app; delete inactive configs with confirmation.
 - **Smart Connect** — picks the fastest working config using real latency checks and traffic verification; auto-switches if the server drops.
 - **Live monitoring** — traffic, ping, logs, system tray and light/dark themes.
@@ -285,7 +285,7 @@ Both builds are for **Windows x64**. [Download the latest release →](https://g
 
 1. Download the **Installer** or **Portable** build.
 2. Run it. The installer sets up the app; the portable build runs without installation.
-3. Import your `.npv`, `.npvt` or `.npvs` file with the Import button or drag & drop. V2Ray / Xray JSON profiles can be imported on the V2Ray tab.
+3. Import your `.npv`, `.npvt` or `.npvs` file with the Import button or drag & drop. V2Ray / Xray (including Xhttp) JSON profiles can be imported on the V2Ray tab.
 4. Select a config and press the power button to connect. For TUN mode, run the app as Administrator.
 
 ### Security and file verification

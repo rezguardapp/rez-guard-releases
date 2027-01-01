@@ -11,7 +11,7 @@
 <p><strong>Download NPV for Windows</strong> — a desktop client for NPV, NPVT and NPVS profiles with integrated V2Ray / Xray support.</p>
 
 <p>
-<img src="https://img.shields.io/badge/version-2.19-1f6feb?style=flat-square" alt="Version 2.19">
+<img src="https://img.shields.io/badge/version-2.20-1f6feb?style=flat-square" alt="Version 2.20">
 <img src="https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows x64">
 <img src="https://img.shields.io/badge/license-Freeware%20Proprietary-7c3aed?style=flat-square" alt="Freeware Proprietary">
 <img src="https://img.shields.io/badge/signature-Ed25519-8250df?style=flat-square" alt="Ed25519 signature">
@@ -64,7 +64,7 @@
 
 > **دانلود بدون حساب GitHub:** لینک‌های بالا مستقیم به فایل‌های Release هستند و برای دانلود به حساب GitHub نیاز ندارید.
 
-## ✨ نسخه 2.19
+## ✨ نسخه 2.20
 
 **Rez Guard v2.20** — دروازه پذیرش EULA، به‌روزرسانی از GitHub و رفع هشدار دستکاری کاذب.
 
@@ -260,7 +260,7 @@ Rez Guard is a Windows desktop client for **NPV for Windows** workflows: import,
 
 Both builds are for **Windows x64**. [Download the latest release →](https://github.com/rezguardapp/rez-guard-releases/releases/latest)
 
-### What's new in 2.19
+### What's new in 2.20
 
 - **EULA gate (v1.1):** the installer and the portable build show the bilingual license and stop until you accept it. Silent installs require `/S --accept-eula`.
 - **Updates from GitHub:** automatic check (at most every 12 hours) plus a manual "Check for updates" action; a download is accepted only with the author's Ed25519 signature and SHA-256.
